@@ -1,0 +1,4 @@
+data/*.xlsx
+output/rfm_customer_segments.csv
+__pycache__/
+.env
